@@ -1,0 +1,1 @@
+*   sort columns in reverse order, or according to a user-specified sort key / compare function (https://github.com/rsheftel/raccoon/issues/3)
