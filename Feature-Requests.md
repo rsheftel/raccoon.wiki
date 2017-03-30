@@ -1,1 +1,1 @@
-*   sort columns according to a user-specified sort key / compare function (https://github.com/rsheftel/raccoon/issues/6)
+*   sort columns according to a user-specified sort key / compare function (https://github.com/rsheftel/raccoon/issues/8)
